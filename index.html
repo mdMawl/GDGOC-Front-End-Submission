@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Saya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100">
+    <nav
+      class="bg-white p-4 flex justify-center md:justify-start items-center md:px-10"
+    >
+      <div class="text-2xl font-bold text-gray-800">Portofolio Saya</div>
+    </nav>
+
+    <section
+      class="container mx-auto px-6 py-20 flex flex-col-reverse md:flex-row md:justify-center gap-10 md:justify-evenly md:items-center"
+    >
+      <div class="w-full md:w-1/2 text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+            Sup, my name is <span class="text-red-600">Muhammad Maulana</span>
+        </h1>
+        <p class="text-gray-600 text-lg mb-8">A beginner dedicated student.</p>
+        <button
+          onclick="document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })"
+          class="bg-black text-white px-6 py-3 rounded-full shadow-lg hover:bg-red-700 transition duration-300"
+        >
+          Lihat Projek
+        </button>
+      </div>
+
+      <div class="w-full md:w-fit flex justify-center mb-10 md:mb-0">
+        <img
+          src="assets/Maulana.jpg"
+          alt=""
+          class="rounded-full shadow-2xl w-64 h-64 object-cover"
+        />
+      </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">
+          Proyek Saya
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300"
+          >
+            <img src="assets/Bookshelf.png" alt="" class="w-full h-64 object-cover" />
+
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Bookshelf</h3>
+              <p class="text-gray-600">
+                Sebuah aplikasi list buku untuk buku yang sudah kita baca dan
+                belum baca, dan juga disediakan fitur untuk mengedit Judul,
+                menghapus buku, dan pencarian buku.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300"
+          >
+            <img
+              src="assets/myTaubat.png"
+              alt=""
+              class="w-full h-64 object-cover"
+            />
+
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">myTaubat</h3>
+              <p class="text-gray-600">
+                Design aplikasi untuk membantu remaja yang ingin bertaubat. Ini
+                merupakan proyek akhir mata kuliah Interaksi Manusia Komputer
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300"
+          >
+            <img src="assets/Apple.png" alt="" class="w-full h-64 object-cover" />
+
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Apple.com</h3>
+              <p class="text-gray-600">
+                Proyek mandiri untuk mengasah kemampuan native html dan css
+                dengan meniru website Apple.com
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white p-6 flex justify-center">
+      <p class="font-medium">
+        Maulana's Page
+      </p>
+    </footer>
+  </body>
+</html>
